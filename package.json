@@ -1,0 +1,27 @@
+{
+  "name": "garv-education-centre",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && vite build --ssr src/render.jsx --outDir work/server && node work/server/render.js",
+    "preview": "vite preview",
+    "test": "node --test tests/security.test.js"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.2.6",
+    "@fontsource-variable/inter-tight": "^5.2.6",
+    "@fontsource/instrument-serif": "^5.3.1",
+    "framer-motion": "^12.23.0",
+    "gsap": "^3.13.0",
+    "lucide-react": "^0.555.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.0",
+    "vite": "^7.2.0"
+  }
+}
